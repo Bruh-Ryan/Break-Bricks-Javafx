@@ -35,7 +35,7 @@ src/main/java/com/ryanmadeit/
 🎯 How to Run
 	1.	Clone the repo
 
-git clone https://github.com/your-username/javafx-arcade-game.git
+git clone (https://github.com/Bruh-Ryan/Break-Bricks-Javafx/tree/main)
 cd javafx-arcade-game
 
 
