@@ -1,9 +1,3 @@
-Got it 👍 You want something like a GitHub repository README / project description for your JavaFX game. I’ll make it structured, professional, and clear so it looks good on GitHub.
-
-Here’s a draft for your repo:
-
-⸻
-
 🎮 JavaFX Arcade Game
 
 A simple JavaFX-based arcade game built in Java. The game features a player-controlled object, randomly generated enemies, scoring mechanics, and basic collision handling. It’s a learning-focused project exploring JavaFX layouts, animations, event handling, and game loop mechanics.
@@ -71,7 +65,3 @@ Pull requests are welcome! For major changes, open an issue first to discuss wha
 📜 License
 
 This project is licensed under the MIT License.
-
-⸻
-
-👉 Do you want me to make this short & game-focused (fun GitHub description) or formal & academic-style (like a project report for submission)?
